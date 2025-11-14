@@ -1,0 +1,20 @@
+[Unit]
+Description=Beowulf Daemon - Distributed GUI Application Manager
+After=network.target
+
+[Service]
+Type=simple
+# Replace with your actual username and virtual environment path
+User=%i
+WorkingDirectory=%h
+ExecStart=%h/Code-new/beowulfd/.venv/bin/beowulfd
+Restart=on-failure
+RestartSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=beowulfd
+
+[Install]
+WantedBy=default.target

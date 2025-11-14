@@ -1,0 +1,14 @@
+# Beowulf daemon configuration
+# Place this at ~/.beowulf/beowulfdrc
+
+# Polling interval in seconds (default: 10)
+polling_interval = 10
+
+# Sticky application assignments
+# Format: sticky.APP_NAME = HOSTNAME
+# These applications will always run on the specified host
+
+# Examples:
+# sticky.firefox = workstation.local
+# sticky.gimp = server1.example.com
+# sticky.inkscape = localhost

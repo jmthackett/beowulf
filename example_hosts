@@ -1,0 +1,9 @@
+# Beowulf hosts configuration
+# Format: hostname or hostname:port (one per line)
+# Lines starting with # are comments
+
+# Example hosts
+# localhost
+# workstation.local
+# server1.example.com:22
+# server2.example.com:2222

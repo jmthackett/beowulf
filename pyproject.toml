@@ -1,0 +1,21 @@
+[project]
+name = "beowulf"
+version = "0.1.0"
+description = "Distributed GUI application launcher using waypipe"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "tinyflux>=1.1.1",
+    "aiohttp>=3.9.0",
+    "plotly>=5.18.0",
+]
+
+[project.scripts]
+beowulf = "beowulf_client:main"
+beowulfd = "beowulf_daemon:main"
+
+[tool.setuptools]
+py-modules = ["beowulf_client", "beowulf_daemon"]
+
+[tool.setuptools.package-dir]
+"" = "src"
